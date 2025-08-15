@@ -1,0 +1,9 @@
+{
+    "purge_delay_ms": 500,
+    "repeat_delay_ms": 500,
+    "mention_delay_ms": 500,
+    "reaction_delay_ms": 500,
+    "remote_check_interval_s": 1.5,
+    "autoreact_check_interval_s": 2.0,
+    "typing_speed": 0.01
+}

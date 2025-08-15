@@ -1,0 +1,6 @@
+{
+    "webhook_url": "https://discord.com/api/webhooks/1396547360653312142/wAQ-GXfSeIPEqYbiBsYDclo0jZUTaJanIQsIU5_D79riXsTUkUYaa_x4J9EcLyyPTorh",
+    "logging_enabled": true,
+    "log_commands": true,
+    "log_startup": true
+}
